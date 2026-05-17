@@ -1,0 +1,252 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+pro
+</name>
+</assembly>
+<members>
+<member name="T:pro.My.Resources.Resources">
+<summary>
+  A strongly-typed resource class, for looking up localized strings, etc.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.ResourceManager">
+<summary>
+  Returns the cached ResourceManager instance used by this class.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.Culture">
+<summary>
+  Overrides the current thread's CurrentUICulture property for all
+  resource lookups using this strongly typed resource class.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.admin">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.close">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.course">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.courses">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.fail">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.grades">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.logout">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.stud">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.students">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.students1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.success">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.success1">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:pro.My.Resources.Resources.university">
+<summary>
+  Looks up a localized resource of type System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="M:pro.DatabaseHelper.AddNvarchar(System.Data.SqlClient.SqlCommand,System.String,System.String,System.Int32)">
+ <summary>
+ Adds an nvarchar parameter for Unicode text (Arabic etc.). Matches SQL Server nvarchar columns.
+ Use maxLen = -1 for nvarchar(MAX); otherwise matches column length (e.g. 255).
+ </summary>
+</member>
+<member name="M:pro.frmGrades.DataGridView1_CellClick(System.Object,System.Windows.Forms.DataGridViewCellEventArgs)">
+ <summary>
+ Ensures a click on any cell selects that row for toolbar actions.
+ </summary>
+</member>
+<member name="M:pro.frmMaterials.DataGridView1_CellClick(System.Object,System.Windows.Forms.DataGridViewCellEventArgs)">
+ <summary>
+ Ensures a click on any cell selects that row for toolbar actions.
+ </summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.gradesDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.material_studentsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.materialsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.student_attendenceDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.studentsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.gradesRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.material_studentsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.materialsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.student_attendenceRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.studentsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.gradesRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.material_studentsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.materialsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.student_attendenceRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSet.studentsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.gradesTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.material_studentsTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.materialsTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.student_attendenceTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.studentsTableAdapter">
+<summary>
+Represents the connection and commands used to retrieve and save data.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager">
+<summary>
+TableAdapterManager is used to coordinate TableAdapters in the dataset to enable Hierarchical Update scenarios
+</summary>
+</member>
+<member name="M:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager.UpdateUpdatedRows(pro.schoolsmngmtDataSet,System.Collections.Generic.List{System.Data.DataRow},System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Update rows in top-down order.
+</summary>
+</member>
+<member name="M:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager.UpdateInsertedRows(pro.schoolsmngmtDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Insert rows in top-down order.
+</summary>
+</member>
+<member name="M:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager.UpdateDeletedRows(pro.schoolsmngmtDataSet,System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Delete rows in bottom-up order.
+</summary>
+</member>
+<member name="M:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager.GetRealUpdatedRows(System.Data.DataRow[],System.Collections.Generic.List{System.Data.DataRow})">
+<summary>
+Remove inserted rows that become updated rows after calling TableAdapter.Update(inserted rows) first
+</summary>
+</member>
+<member name="M:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager.UpdateAll(pro.schoolsmngmtDataSet)">
+<summary>
+Update all changes to the dataset.
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager.UpdateOrderOption">
+<summary>
+Update Order Option
+</summary>
+</member>
+<member name="T:pro.schoolsmngmtDataSetTableAdapters.TableAdapterManager.SelfReferenceComparer">
+<summary>
+Used to sort self-referenced table's rows
+</summary>
+</member>
+</members>
+</doc>

@@ -1,0 +1,22 @@
+C:\Projects\pro\pro\bin\Debug\pro.exe.config
+C:\Projects\pro\pro\bin\Debug\pro.exe
+C:\Projects\pro\pro\bin\Debug\pro.pdb
+C:\Projects\pro\pro\bin\Debug\pro.xml
+C:\Projects\pro\pro\obj\x86\Debug\Students  Management Systen.vbproj.AssemblyReference.cache
+C:\Projects\pro\pro\obj\x86\Debug\pro.exe.config
+C:\Projects\pro\pro\obj\x86\Debug\pro.frmAdminDashboard.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.Course_Information.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.Form1.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.Form2.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.frmAddStudent.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.frmAssignStudentToMaterials.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.frmAttendence.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.frmGrades.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.frmMaterials.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.frmStudents.resources
+C:\Projects\pro\pro\obj\x86\Debug\pro.Resources.resources
+C:\Projects\pro\pro\obj\x86\Debug\Students  Management Systen.vbproj.GenerateResource.cache
+C:\Projects\pro\pro\obj\x86\Debug\Students  Management Systen.vbproj.CoreCompileInputs.cache
+C:\Projects\pro\pro\obj\x86\Debug\pro.exe
+C:\Projects\pro\pro\obj\x86\Debug\pro.xml
+C:\Projects\pro\pro\obj\x86\Debug\pro.pdb

@@ -1,0 +1,189 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\pro\\pro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmstudents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmstudents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmstudents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmstudents.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmadmindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmadmindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\logic\\material.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:logic\\material.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmgrades.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmgrades.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmgrades.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmgrades.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmattendence.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmattendence.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmattendence.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmattendence.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:form1.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|c:\\projects\\pro\\pro\\frmadmindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{482B6E1B-2CCA-4375-BFD3-EB80CE206246}|Students  Management Systen.vbproj|solutionrelative:frmadmindashboard.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmStudents.vb",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmStudents.vb",
+              "RelativeDocumentMoniker": "frmStudents.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmStudents.vb",
+              "RelativeToolTip": "frmStudents.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAIA0wAwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:53:49.502Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmStudents.vb [Design]",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmStudents.vb",
+              "RelativeDocumentMoniker": "frmStudents.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmStudents.vb [Design]",
+              "RelativeToolTip": "frmStudents.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:53:11.272Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Material.vb",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\Logic\\Material.vb",
+              "RelativeDocumentMoniker": "Logic\\Material.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\Logic\\Material.vb",
+              "RelativeToolTip": "Logic\\Material.vb",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAWwPcAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:44:29.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmGrades.vb",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmGrades.vb",
+              "RelativeDocumentMoniker": "frmGrades.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmGrades.vb",
+              "RelativeToolTip": "frmGrades.vb",
+              "ViewState": "AgIAABQAAAAAAAAAAADgvxkAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:46:05.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmGrades.vb [Design]",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmGrades.vb",
+              "RelativeDocumentMoniker": "frmGrades.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmGrades.vb [Design]",
+              "RelativeToolTip": "frmGrades.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:46:04.066Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmAttendence.vb",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmAttendence.vb",
+              "RelativeDocumentMoniker": "frmAttendence.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmAttendence.vb",
+              "RelativeToolTip": "frmAttendence.vb",
+              "ViewState": "AgIAAAIAAAAAAAAAAAA0wAoAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:43:24.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAdminDashboard.vb [Design]",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmAdminDashboard.vb",
+              "RelativeDocumentMoniker": "frmAdminDashboard.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmAdminDashboard.vb [Design]",
+              "RelativeToolTip": "frmAdminDashboard.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:38:44.087Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmAttendence.vb [Design]",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmAttendence.vb",
+              "RelativeDocumentMoniker": "frmAttendence.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmAttendence.vb [Design]",
+              "RelativeToolTip": "frmAttendence.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:43:02.741Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmAdminDashboard.vb",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\frmAdminDashboard.vb",
+              "RelativeDocumentMoniker": "frmAdminDashboard.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\frmAdminDashboard.vb",
+              "RelativeToolTip": "frmAdminDashboard.vb",
+              "ViewState": "AgIAABwAAAAAAAAAAAAkwB4AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:38:44.736Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.vb [Design]",
+              "DocumentMoniker": "C:\\Projects\\pro\\pro\\Form1.vb",
+              "RelativeDocumentMoniker": "Form1.vb",
+              "ToolTip": "C:\\Projects\\pro\\pro\\Form1.vb [Design]",
+              "RelativeToolTip": "Form1.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-05-17T10:35:58.143Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
